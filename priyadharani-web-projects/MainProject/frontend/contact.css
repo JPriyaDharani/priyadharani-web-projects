@@ -1,0 +1,108 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff;
+  color: #333;
+  padding-top: 50px; /* equal to your navbar height */
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;        /* makes it stick to the top */
+  top: 0;
+  left: 0;
+  width: 95%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #47107e;
+  padding: 15px 40px;
+  color: white;
+  z-index: 1000;          /* ensures it stays above other elements */
+}
+
+.navbar nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.navbar nav a:hover {
+  color: #7c3cbc;
+}
+
+/* Contact Section */
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+  background: #976ac4;
+}
+
+.contact h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.contact-info {
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.contact-info a {
+  color: #47107e;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Form styling */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+  background: linear-gradient(45deg, #47107e, #7c3cbc);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact input,
+.contact textarea {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  border-color: #47107e;
+  box-shadow: 0 0 6px rgba(71,16,126,0.2);
+}
+
+.contact button {
+  padding: 12px;
+  background: linear-gradient(45deg, #47107e, #7c3cbc);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.3s; /* fixed */
+}
+
+
+.contact button:hover {
+  background: linear-gradient(45deg, #7c3cbc, #47107e);
+  transform: translateY(-2px);
+}

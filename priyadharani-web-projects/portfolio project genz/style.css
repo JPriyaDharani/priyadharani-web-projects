@@ -1,0 +1,204 @@
+/* General */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #000814;
+  color: #ffffff;
+  margin: 0;
+  padding-top: 50px;
+}
+
+/* Navbar */
+/* .navbar {
+  background: #001d3d !important;
+} */
+.navbar-brand {
+  font-weight: bold;
+  color: #00b4d8 !important;
+}
+.navbar a{
+  color: #00b4d8 ;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: linear-gradient(to right, #000814, #001d3d);
+  color: white;
+}
+.hero h1 span {
+  color: #00b4d8;
+}
+.btn-primary {
+  background: #00b4d8;
+  border: none;
+}
+.btn-primary:hover {
+  background: #0077b6;
+}
+
+/* Section Titles */
+.section-title {
+  color: #00b4d8;
+  margin-bottom: 30px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* About Section */
+#about {
+  background: #000814;  
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 3px solid #003566; /* separation line */
+  border-top: 3px solid #003566;
+}
+
+#about p {
+  max-width: 900px; /* keeps text centered and neat */
+  margin: auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Skills Section */
+#skills {
+  background: #000814;  /* slightly darker than about */
+  color: white;
+  padding: 60px 20px;
+  border-bottom: 3px solid #003566;
+}
+#skills h4 {
+  color: #00b4d8;
+}
+
+/* Language Cards */
+.lang-card {
+  background: #001d3d;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+  color: white;
+}
+.lang-card:hover {
+  background: #003566;
+  transform: scale(1.05);
+}
+.lang-card h3 {
+  color: #00b4d8;
+}
+
+/* Skill Cards */
+.skill-card {
+  background: #001d3d;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+  color: white;
+}
+.skill-card:hover {
+  background: #003566;
+  transform: scale(1.05);
+}
+.skill-card h3 {
+  color: #00b4d8;
+}
+
+/* Project Cards */
+.project-card {
+  background: #001d3d;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+  color: white;
+}
+.project-card:hover {
+  background: #003566;
+  transform: scale(1.05);
+}
+.project-card h3 {
+  color: #00b4d8;
+}
+
+/* Internship Cards */
+.internship-card {
+  background: #001d3d;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+  color: white;
+
+}
+.internship-card:hover {
+  background: #003566;
+  transform: scale(1.05);
+}
+.internship-card h4 {
+  color: #00b4d8;
+}
+
+/* Education Cards */
+.edu-card {
+  background: #001d3d;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+  color: white;
+}
+.edu-card:hover {
+  background: #003566;
+  transform: scale(1.05);
+}
+.edu-card h4 {
+  color: #00b4d8;
+}
+
+/* Footer */
+footer {
+  background: #001d3d;
+  color: white;
+}
+
+
+
+/* Projects Section */
+#projects {
+  background: #000814;   /* dark bg like about */
+  padding: 60px 20px;
+  /* border-top: 3px solid #003566; */
+  border-bottom: 3px solid #003566;
+}
+
+/* Internship Section */
+#internship {
+  background: #000814;   /* same black bg */
+  padding: 60px 20px;
+  border-top: 3px solid #003566;
+  /* border-bottom: 3px solid #003566; */
+}
+
+/* Education Section */
+#education {
+  background: #000814;
+  padding: 60px 20px;
+  /* border-top: 3px solid #003566; */
+  border-bottom: 3px solid #003566;
+}
+
+/* Contact Section */
+#contact {
+  background: linear-gradient(to right, #000814, #001d3d);
+  padding: 60px 20px;
+  border-top: 3px solid #003566;
+  color: white;
+}
+
+.main{
+  background-color: #000814;
+ 
+}
